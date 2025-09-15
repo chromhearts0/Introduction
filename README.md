@@ -35,7 +35,7 @@ Visit our official online store to browse the full collection:
 
 | Glasses | Sunglasses | Accessories |
 |---------|------------|-------------|
-| ![Glasses]([https://chromeheartsglassesofficial.com/wp-content/uploads/2024/06/chrome-hearts-glasses.jpg](https://chromeheartsglassesofficial.com/wp-content/uploads/2025/09/10004-5.webp)) | ![Sunglasses](https://chromeheartsglassesofficial.com/wp-content/uploads/2025/09/Lordie-Sunglasses.webp) | ![Accessories]([https://chromeheartsglassesofficial.com/wp-content/uploads/2024/06/chrome-hearts-accessories.jpg](https://chromeheartsglassesofficial.com/wp-content/uploads/2025/09/10003-15.webp)) |
+| https://chromeheartsglassesofficial.com/wp-content/uploads/2025/09/5b05991e-839f-4022-b1a3-5cd0bfcf39c1-430x430.webp | https://chromeheartsglassesofficial.com/wp-content/uploads/2025/09/10003-15.webp| https://chromeheartsglassesofficial.com/wp-content/uploads/2025/09/10004-10-430x430.webp|
 
 ---
 
