@@ -1,6 +1,6 @@
 # 😎 Chrome Hearts Glasses Official
 
-![Chrome Hearts Glasses Banner](https://chromeheartsglassesofficial.com/wp-content/uploads/2024/06/chrome-hearts-glasses-banner.jpg)
+![Chrome Hearts Glasses Banner](![Image](https://github.com/user-attachments/assets/9285774e-e19b-4e0b-8011-39588e4933c9))
 
 Welcome to the **official :contentReference[oaicite:1]{index=1} Glasses GitHub repository** — the digital home for authentic **Chrome Hearts Glasses, Sunglasses, and Accessories**.  
 
@@ -35,7 +35,7 @@ Visit our official online store to browse the full collection:
 
 | Glasses | Sunglasses | Accessories |
 |---------|------------|-------------|
-| ![Glasses](https://chromeheartsglassesofficial.com/wp-content/uploads/2024/06/chrome-hearts-glasses.jpg) | ![Sunglasses](https://chromeheartsglassesofficial.com/wp-content/uploads/2024/06/chrome-hearts-sunglasses.jpg) | ![Accessories](https://chromeheartsglassesofficial.com/wp-content/uploads/2024/06/chrome-hearts-accessories.jpg) |
+| ![Glasses]([https://chromeheartsglassesofficial.com/wp-content/uploads/2024/06/chrome-hearts-glasses.jpg](https://chromeheartsglassesofficial.com/wp-content/uploads/2025/09/10004-5.webp)) | ![Sunglasses](https://chromeheartsglassesofficial.com/wp-content/uploads/2025/09/Lordie-Sunglasses.webp) | ![Accessories]([https://chromeheartsglassesofficial.com/wp-content/uploads/2024/06/chrome-hearts-accessories.jpg](https://chromeheartsglassesofficial.com/wp-content/uploads/2025/09/10003-15.webp)) |
 
 ---
 
